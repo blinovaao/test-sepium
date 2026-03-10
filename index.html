@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet">
+
+  <title>Тестовое задание Sepium, Блинова Александра</title>
+</head>
+<body>
+  <header></header>
+
+  <main>
+    <h1 class="visually-hidden">Интернет-магазин мебели.</h1>
+
+    <section class="cards">
+      <h2 class="visually-hidden">Каталог мебели.</h2>
+
+      <div class="cards__wrapper">
+        <ul class="cards__list">
+          <li class="cards__item card" tabindex="0" data-href="/card">
+            <div class="card__slider-container">
+              <p class="card__description">Описание товара</p>
+              <div class="card__slider card-slider swiper">
+                <ul class="card-slider__list swiper-wrapper">
+                  <li class="card-slider__item card-slider__item--current swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                </ul>
+
+                <div class="card-slider__buttons">
+                  <button class="card-slider__button card-slider__button--prev slider-button slider-button--prev swiper-button-prev" type="button">
+                    <span class="visually-hidden">Предыдущий слайд.</span>
+                  </button>
+                  <button class="card-slider__button card-slider__button--next slider-button slider-button--next swiper-button-next" type="button">
+                    <span class="visually-hidden">Следующий слайд.</span>
+                  </button>
+                </div>
+
+                <button class="card-slider__zoom" type="button">
+                  <span class="visually-hidden">Открыть изображение.</span>
+                </button>
+
+                <ul class="card-slider__pagination card-pagination swiper-pagination">
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button card-pagination__button--current" type="button">
+                      <span class="visually-hidden">Слайд 1.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 2.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 3.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 4.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 5.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 6.</span>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="card__content">
+              <div class="card__info">
+                <p class="card__article card-group-title">Артикул <span>—</span> <span class="card__article-number">4607</span></p>
+                <a class="card__title-link" href="#">
+                  <h3 class="card__title">Угловая бежевая кухня на заказ с матовыми фасадами в современном стиле «Нарцисс»</h3>
+                </a>
+              </div>
+
+              <div class="card__materials">
+                <p class="card__materials-title card-group-title">Варианты материалов</p>
+
+                <ul class="card__materials-list materials">
+                  <li class="materials__item">
+                    <button class="materials__button materials__button--active" type="button">ПВХ</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Эмаль</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Пластик</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Массив</button>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card__price-list">
+                <div class="card__price-inner">
+                  <span class="card-group-title card__price-title">Цена от</span>
+                  <span class="card__price">515 700</span>
+
+                  <p class="card__linear-meter card-group-title">Погонный метр от <span>—</span> <span class="card__linear-price">30 000</span></p>
+                </div>
+
+                <a class="card__link card__link--buy button button--primary" href="#">Заказать</a>
+              </div>
+
+              <footer class="card__footer">
+                <button class="card__button card__button--favourite">
+                  <span class="card__button-text">57</span>
+                  <span class="visually-hidden">Добавить в избранное.</span>
+                </button>
+
+                <a class="card__link card__link--price" href="/calc" target="_blank">Рассчитать стоимость</a>
+              </footer>
+            </div>
+          </li>
+
+          <li class="cards__item card" tabindex="0" data-href="/card">
+            <div class="card__slider-container">
+              <p class="card__description">Описание товара</p>
+              <div class="card__slider card-slider swiper">
+                <ul class="card-slider__list swiper-wrapper">
+                  <li class="card-slider__item card-slider__item--current swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                </ul>
+
+                <div class="card-slider__buttons">
+                  <button class="card-slider__button card-slider__button--prev slider-button slider-button--prev swiper-button-prev" type="button">
+                    <span class="visually-hidden">Предыдущий слайд.</span>
+                  </button>
+                  <button class="card-slider__button card-slider__button--next slider-button slider-button--next swiper-button-next" type="button">
+                    <span class="visually-hidden">Следующий слайд.</span>
+                  </button>
+                </div>
+
+                <button class="card-slider__zoom" type="button">
+                  <span class="visually-hidden">Открыть изображение.</span>
+                </button>
+
+                <ul class="card-slider__pagination card-pagination swiper-pagination">
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button card-pagination__button--current" type="button">
+                      <span class="visually-hidden">Слайд 1.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 2.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 3.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 4.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 5.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 6.</span>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="card__content">
+              <div class="card__info">
+                <p class="card__article card-group-title">Артикул <span>—</span> <span class="card__article-number">4607</span></p>
+                <a class="card__title-link" href="#">
+                  <h3 class="card__title">Угловая бежевая кухня на заказ с матовыми фасадами в современном стиле «Нарцисс»</h3>
+                </a>
+              </div>
+
+              <div class="card__materials">
+                <p class="card__materials-title card-group-title">Варианты материалов</p>
+
+                <ul class="card__materials-list materials">
+                  <li class="materials__item">
+                    <button class="materials__button materials__button--active" type="button">ПВХ</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Эмаль</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Пластик</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Массив</button>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card__price-list">
+                <div class="card__price-inner">
+                  <span class="card-group-title card__price-title">Цена от</span>
+                  <span class="card__price">515 700</span>
+
+                  <p class="card__linear-meter card-group-title">Погонный метр от <span>—</span> <span class="card__linear-price">30 000</span></p>
+                </div>
+
+                <a class="card__link card__link--buy button button--primary" href="#">Заказать</a>
+              </div>
+
+              <footer class="card__footer">
+                <button class="card__button card__button--favourite">
+                  <span class="card__button-text">57</span>
+                  <span class="visually-hidden">Добавить в избранное.</span>
+                </button>
+
+                <a class="card__link card__link--price" href="/calc" target="_blank">Рассчитать стоимость</a>
+              </footer>
+            </div>
+          </li>
+
+          <li class="cards__item card" tabindex="0" data-href="/card">
+            <div class="card__slider-container">
+              <p class="card__description">Описание товара</p>
+              <div class="card__slider card-slider swiper">
+                <ul class="card-slider__list swiper-wrapper">
+                  <li class="card-slider__item card-slider__item--current swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                </ul>
+
+                <div class="card-slider__buttons">
+                  <button class="card-slider__button card-slider__button--prev slider-button slider-button--prev swiper-button-prev" type="button">
+                    <span class="visually-hidden">Предыдущий слайд.</span>
+                  </button>
+                  <button class="card-slider__button card-slider__button--next slider-button slider-button--next swiper-button-next" type="button">
+                    <span class="visually-hidden">Следующий слайд.</span>
+                  </button>
+                </div>
+
+                <button class="card-slider__zoom" type="button">
+                  <span class="visually-hidden">Открыть изображение.</span>
+                </button>
+
+                <ul class="card-slider__pagination card-pagination swiper-pagination">
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button card-pagination__button--current" type="button">
+                      <span class="visually-hidden">Слайд 1.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 2.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 3.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 4.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 5.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 6.</span>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="card__content">
+              <div class="card__info">
+                <p class="card__article card-group-title">Артикул <span>—</span> <span class="card__article-number">4607</span></p>
+                <a class="card__title-link" href="#">
+                  <h3 class="card__title">Угловая бежевая кухня на заказ с матовыми фасадами в современном стиле «Нарцисс»</h3>
+                </a>
+              </div>
+
+              <div class="card__materials">
+                <p class="card__materials-title card-group-title">Варианты материалов</p>
+
+                <ul class="card__materials-list materials">
+                  <li class="materials__item">
+                    <button class="materials__button materials__button--active" type="button">ПВХ</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Эмаль</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Пластик</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Массив</button>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card__price-list">
+                <div class="card__price-inner">
+                  <span class="card-group-title card__price-title">Цена от</span>
+                  <span class="card__price">515 700</span>
+
+                  <p class="card__linear-meter card-group-title">Погонный метр от <span>—</span> <span class="card__linear-price">30 000</span></p>
+                </div>
+
+                <a class="card__link card__link--buy button button--primary" href="#">Заказать</a>
+              </div>
+
+              <footer class="card__footer">
+                <button class="card__button card__button--favourite">
+                  <span class="card__button-text">57</span>
+                  <span class="visually-hidden">Добавить в избранное.</span>
+                </button>
+
+                <a class="card__link card__link--price" href="/calc" target="_blank">Рассчитать стоимость</a>
+              </footer>
+            </div>
+          </li>
+
+          <li class="cards__item card" tabindex="0" data-href="/card">
+            <div class="card__slider-container">
+              <p class="card__description">Описание товара</p>
+              <div class="card__slider card-slider swiper">
+                <ul class="card-slider__list swiper-wrapper">
+                  <li class="card-slider__item card-slider__item--current swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                </ul>
+
+                <div class="card-slider__buttons">
+                  <button class="card-slider__button card-slider__button--prev slider-button slider-button--prev swiper-button-prev" type="button">
+                    <span class="visually-hidden">Предыдущий слайд.</span>
+                  </button>
+                  <button class="card-slider__button card-slider__button--next slider-button slider-button--next swiper-button-next" type="button">
+                    <span class="visually-hidden">Следующий слайд.</span>
+                  </button>
+                </div>
+
+                <button class="card-slider__zoom" type="button">
+                  <span class="visually-hidden">Открыть изображение.</span>
+                </button>
+
+                <ul class="card-slider__pagination card-pagination swiper-pagination">
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button card-pagination__button--current" type="button">
+                      <span class="visually-hidden">Слайд 1.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 2.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 3.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 4.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 5.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 6.</span>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="card__content">
+              <div class="card__info">
+                <p class="card__article card-group-title">Артикул <span>—</span> <span class="card__article-number">4607</span></p>
+                <a class="card__title-link" href="#">
+                  <h3 class="card__title">Угловая бежевая кухня на заказ с матовыми фасадами в современном стиле «Нарцисс»</h3>
+                </a>
+              </div>
+
+              <div class="card__materials">
+                <p class="card__materials-title card-group-title">Варианты материалов</p>
+
+                <ul class="card__materials-list materials">
+                  <li class="materials__item">
+                    <button class="materials__button materials__button--active" type="button">ПВХ</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Эмаль</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Пластик</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Массив</button>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card__price-list">
+                <div class="card__price-inner">
+                  <span class="card-group-title card__price-title">Цена от</span>
+                  <span class="card__price">515 700</span>
+
+                  <p class="card__linear-meter card-group-title">Погонный метр от <span>—</span> <span class="card__linear-price">30 000</span></p>
+                </div>
+
+                <a class="card__link card__link--buy button button--primary" href="#">Заказать</a>
+              </div>
+
+              <footer class="card__footer">
+                <button class="card__button card__button--favourite">
+                  <span class="card__button-text">57</span>
+                  <span class="visually-hidden">Добавить в избранное.</span>
+                </button>
+
+                <a class="card__link card__link--price" href="/calc" target="_blank">Рассчитать стоимость</a>
+              </footer>
+            </div>
+          </li>
+
+          <li class="cards__item card" tabindex="0" data-href="/card">
+            <div class="card__slider-container">
+              <p class="card__description">Описание товара</p>
+              <div class="card__slider card-slider swiper">
+                <ul class="card-slider__list swiper-wrapper">
+                  <li class="card-slider__item card-slider__item--current swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                </ul>
+
+                <div class="card-slider__buttons">
+                  <button class="card-slider__button card-slider__button--prev slider-button slider-button--prev swiper-button-prev" type="button">
+                    <span class="visually-hidden">Предыдущий слайд.</span>
+                  </button>
+                  <button class="card-slider__button card-slider__button--next slider-button slider-button--next swiper-button-next" type="button">
+                    <span class="visually-hidden">Следующий слайд.</span>
+                  </button>
+                </div>
+
+                <button class="card-slider__zoom" type="button">
+                  <span class="visually-hidden">Открыть изображение.</span>
+                </button>
+
+                <ul class="card-slider__pagination card-pagination swiper-pagination">
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button card-pagination__button--current" type="button">
+                      <span class="visually-hidden">Слайд 1.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 2.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 3.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 4.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 5.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 6.</span>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="card__content">
+              <div class="card__info">
+                <p class="card__article card-group-title">Артикул <span>—</span> <span class="card__article-number">4607</span></p>
+                <a class="card__title-link" href="#">
+                  <h3 class="card__title">Угловая бежевая кухня на заказ с матовыми фасадами в современном стиле «Нарцисс»</h3>
+                </a>
+              </div>
+
+              <div class="card__materials">
+                <p class="card__materials-title card-group-title">Варианты материалов</p>
+
+                <ul class="card__materials-list materials">
+                  <li class="materials__item">
+                    <button class="materials__button materials__button--active" type="button">ПВХ</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Эмаль</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Пластик</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Массив</button>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card__price-list">
+                <div class="card__price-inner">
+                  <span class="card-group-title card__price-title">Цена от</span>
+                  <span class="card__price">515 700</span>
+
+                  <p class="card__linear-meter card-group-title">Погонный метр от <span>—</span> <span class="card__linear-price">30 000</span></p>
+                </div>
+
+                <a class="card__link card__link--buy button button--primary" href="#">Заказать</a>
+              </div>
+
+              <footer class="card__footer">
+                <button class="card__button card__button--favourite">
+                  <span class="card__button-text">57</span>
+                  <span class="visually-hidden">Добавить в избранное.</span>
+                </button>
+
+                <a class="card__link card__link--price" href="/calc" target="_blank">Рассчитать стоимость</a>
+              </footer>
+            </div>
+          </li>
+
+          <li class="cards__item card" tabindex="0" data-href="/card">
+            <div class="card__slider-container">
+              <p class="card__description">Описание товара</p>
+              <div class="card__slider card-slider swiper">
+                <ul class="card-slider__list swiper-wrapper">
+                  <li class="card-slider__item card-slider__item--current swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                  <li class="card-slider__item swiper-slide">
+                    <img class="card-slider__image" src="images/slider-1@1x.jpg" srcset="images/slider-1@2x.jpg 2x" width="508" height="339" alt="" data-src="images/slider-1@2x.jpg">
+                  </li>
+                </ul>
+
+                <div class="card-slider__buttons">
+                  <button class="card-slider__button card-slider__button--prev slider-button slider-button--prev swiper-button-prev" type="button">
+                    <span class="visually-hidden">Предыдущий слайд.</span>
+                  </button>
+                  <button class="card-slider__button card-slider__button--next slider-button slider-button--next swiper-button-next" type="button">
+                    <span class="visually-hidden">Следующий слайд.</span>
+                  </button>
+                </div>
+
+                <button class="card-slider__zoom" type="button">
+                  <span class="visually-hidden">Открыть изображение.</span>
+                </button>
+
+                <ul class="card-slider__pagination card-pagination swiper-pagination">
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button card-pagination__button--current" type="button">
+                      <span class="visually-hidden">Слайд 1.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 2.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 3.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 4.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 5.</span>
+                    </button>
+                  </li>
+                  <li class="card-pagination__item">
+                    <button class="card-pagination__button" type="button">
+                      <span class="visually-hidden">Слайд 6.</span>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="card__content">
+              <div class="card__info">
+                <p class="card__article card-group-title">Артикул <span>—</span> <span class="card__article-number">4607</span></p>
+                <a class="card__title-link" href="#">
+                  <h3 class="card__title">Угловая бежевая кухня на заказ с матовыми фасадами в современном стиле «Нарцисс»</h3>
+                </a>
+              </div>
+
+              <div class="card__materials">
+                <p class="card__materials-title card-group-title">Варианты материалов</p>
+
+                <ul class="card__materials-list materials">
+                  <li class="materials__item">
+                    <button class="materials__button materials__button--active" type="button">ПВХ</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Эмаль</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Пластик</button>
+                  </li>
+                  <li class="materials__item">
+                    <button class="materials__button" type="button">Массив</button>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card__price-list">
+                <div class="card__price-inner">
+                  <span class="card-group-title card__price-title">Цена от</span>
+                  <span class="card__price">515 700</span>
+
+                  <p class="card__linear-meter card-group-title">Погонный метр от <span>—</span> <span class="card__linear-price">30 000</span></p>
+                </div>
+
+                <a class="card__link card__link--buy button button--primary" href="#">Заказать</a>
+              </div>
+
+              <footer class="card__footer">
+                <button class="card__button card__button--favourite">
+                  <span class="card__button-text">57</span>
+                  <span class="visually-hidden">Добавить в избранное.</span>
+                </button>
+
+                <a class="card__link card__link--price" href="/calc" target="_blank">Рассчитать стоимость</a>
+              </footer>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer></footer>
+
+  <script src="js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="js/swiper.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+  <script src="js/fancybox.js"></script>
+</body>
+</html>
